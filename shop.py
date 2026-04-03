@@ -39,13 +39,8 @@ class cart():
         return len(self.products)
     def __str__(self):
         return f"Товары в корзине:{[str(p) for p in self.products]}, общая цена: {self.total()}"
-# Создаём товары
 phone = DigitalProduct("Смартфон", 20000, 128)
-book = PhysicalProduct("Книга", 500, 1)
-chair = PhysicalProduct("Стул", 3000, 10)
 cart = cart()
 cart.add(phone)
-cart.add(book)
-cart.add(chair)
 cart.remove(phone)
 print(cart)
